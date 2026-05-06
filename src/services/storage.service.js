@@ -1,5 +1,9 @@
 const ImageKit = require("@imagekit/nodejs");
 
+
+console.log("ImageKit key loaded:", process.env.IMAGEKIT_PRIVATE_KEY);
+
+
 const imagekit = new ImageKit({
   privateKey: process.env.IMAGEKIT_PRIVATE_KEY,
 });
